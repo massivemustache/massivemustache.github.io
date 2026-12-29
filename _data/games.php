@@ -28,6 +28,72 @@
  */
 return [
 
+  // ───────────────────────────── Gangs of Nightglade
+  'gangsofnightglade' => [
+    'title'        => 'Gangs of Nightglade',
+    'short_title'  => 'Gangs of Nightglade',
+    'genre'        => 'Cyberpunk driving action',
+    'tagline'      => 'Drive for the gang. Pay off the debt.',
+    'status'       => 'coming-soon',
+    'status_label' => 'Coming soon',
+    'platforms'    => 'PC (Steam)',
+
+    'logo'     => '/assets/games/gangsofnightglade/logo.png',
+    'capsule'  => '/assets/games/gangsofnightglade/capsule.jpg',
+    'capsule_has_title' => true,   // capsule already shows the logo → don't overlay it on the home card
+    'backdrop' => '/assets/games/gangsofnightglade/backdrop.jpg',
+
+    'theme' => [
+      'accent'    => '#35d6ff',   // neon cyan (title)
+      'accent_2'  => '#c04bff',   // neon purple
+      'on_accent' => '#06121a',   // text colour on accent buttons
+    ],
+
+    'description' => [
+      'Gangs of Nightglade is a driving action game set on a cyberpunk island city of anthropomorphic animals. Your gang’s boss has vanished and left a sizable debt behind. You take the wheel as Matoaka, the gang’s driver: race, haul hot cargo and outrun the police to pay it off.',
+      'And when there’s a score to settle with another gang, the cards come out. Every card is someone from your crew: build hands you know from poker, and use their abilities to break up your opponent’s hand before it’s finished.',
+    ],
+    'features' => [
+      'An open island city with seven districts, from neon-lit Lantern Row to the flooded suburbs',
+      'Street races, smuggling runs and police chases that get hotter the longer you run',
+      'Card duels between gangs, with poker hands and special abilities',
+      'A single-player story where you decide who to help, and that shapes the ending',
+    ],
+
+    // Optional: row of card art shown on the game page.
+    'cards_title' => 'Meet the crew.',
+    'cards' => [
+      '/assets/games/gangsofnightglade/cards/card-01.webp',
+      '/assets/games/gangsofnightglade/cards/card-02.webp',
+      '/assets/games/gangsofnightglade/cards/card-03.webp',
+      '/assets/games/gangsofnightglade/cards/card-04.webp',
+      '/assets/games/gangsofnightglade/cards/card-05.webp',
+      '/assets/games/gangsofnightglade/cards/card-06.webp',
+      '/assets/games/gangsofnightglade/cards/card-07.webp',
+      '/assets/games/gangsofnightglade/cards/card-08.webp',
+    ],
+
+    'videos' => [
+      ['youtube' => 'nhYE_kz0QKU', 'title' => 'Gangs of Nightglade – Gameplay Trailer'],
+    ],
+
+    'screenshots_title' => 'Welcome to Nightglade.',
+    'screenshots' => [
+      ['src' => '/assets/games/gangsofnightglade/screenshots/jump.jpg', 'alt' => 'Taxi jumping a raised bridge at the docks with the police in pursuit'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/race.jpg', 'alt' => 'Street race through the forest, trading paint at 180 km/h'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/brass.jpg', 'alt' => 'Story scene: Brass calls the crew as a hologram and asks about the missing cargo'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/sunkwater.jpg', 'alt' => 'Driving through Sunkwater, a floating settlement lit by lanterns'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/cards.jpg', 'alt' => 'Card battle on a subway platform'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/chase.jpg', 'alt' => 'Police chase down a neon-lit street'],
+    ],
+
+    'stores' => [
+      ['type' => 'steam', 'label' => 'Wishlist on Steam', 'url' => 'https://store.steampowered.com/app/5357260/Gangs_of_Nightglade/'],
+    ],
+
+    'press_kit' => '',   // e.g. '/gangsofnightglade/press/'
+  ],
+
   // ───────────────────────────── Re:act
   'react' => [
     'title'        => 'Re:act',
@@ -125,72 +191,6 @@ return [
         ],
       ],
     ],
-  ],
-
-  // ───────────────────────────── Gangs of Nightglade
-  'gangsofnightglade' => [
-    'title'        => 'Gangs of Nightglade',
-    'short_title'  => 'Gangs of Nightglade',
-    'genre'        => 'Cyberpunk poker-based card battler',
-    'tagline'      => 'A cyberpunk poker-based card battler.',
-    'status'       => 'coming-soon',
-    'status_label' => 'Coming soon',
-    'platforms'    => 'PC (Steam)',
-
-    'logo'     => '/assets/games/gangsofnightglade/logo.png',
-    'capsule'  => '/assets/games/gangsofnightglade/capsule.jpg',
-    'capsule_has_title' => true,   // capsule already shows the logo → don't overlay it on the home card
-    'backdrop' => '/assets/games/gangsofnightglade/backdrop.jpg',
-
-    'theme' => [
-      'accent'    => '#35d6ff',   // neon cyan (title)
-      'accent_2'  => '#c04bff',   // neon purple
-      'on_accent' => '#06121a',   // text colour on accent buttons
-    ],
-
-    'description' => [
-      'Gangs of Nightglade is a cyberpunk poker-based card battler set in the neon-soaked streets of Nightglade.',
-      'Build strong hands, put your crew on the board and use every character’s special ability to outplay rival gangs, one tense card battle at a time.',
-    ],
-    'features' => [
-      'Poker-style hands meet tactical card battles',
-      'A crew of characters with unique special abilities',
-      'Story mode with a gritty cyberpunk cast',
-      'Multiplayer for head-to-head showdowns',
-    ],
-
-    // Optional: row of card art shown on the game page.
-    'cards_title' => 'Meet the crew.',
-    'cards' => [
-      '/assets/games/gangsofnightglade/cards/card-01.webp',
-      '/assets/games/gangsofnightglade/cards/card-02.webp',
-      '/assets/games/gangsofnightglade/cards/card-03.webp',
-      '/assets/games/gangsofnightglade/cards/card-04.webp',
-      '/assets/games/gangsofnightglade/cards/card-05.webp',
-      '/assets/games/gangsofnightglade/cards/card-06.webp',
-      '/assets/games/gangsofnightglade/cards/card-07.webp',
-      '/assets/games/gangsofnightglade/cards/card-08.webp',
-    ],
-
-    'videos' => [
-      ['youtube' => 'nhYE_kz0QKU', 'title' => 'Gangs of Nightglade – Gameplay Trailer'],
-    ],
-
-    'screenshots_title' => 'Welcome to Nightglade.',
-    'screenshots' => [
-      ['src' => '/assets/games/gangsofnightglade/screenshots/jump.jpg', 'alt' => 'Taxi jumping a raised bridge at the docks with the police in pursuit'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/race.jpg', 'alt' => 'Street race through the forest, trading paint at 180 km/h'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/brass.jpg', 'alt' => 'Story scene: Brass calls the crew as a hologram and asks about the missing cargo'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/sunkwater.jpg', 'alt' => 'Driving through Sunkwater, a floating settlement lit by lanterns'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/cards.jpg', 'alt' => 'Card battle on a subway platform'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/chase.jpg', 'alt' => 'Police chase down a neon-lit street'],
-    ],
-
-    'stores' => [
-      ['type' => 'steam', 'label' => 'Wishlist on Steam', 'url' => 'https://store.steampowered.com/app/5357260/Gangs_of_Nightglade/'],
-    ],
-
-    'press_kit' => '',   // e.g. '/gangsofnightglade/press/'
   ],
 
   // ───────────────────────────── BrightGlade Tales
