@@ -4,16 +4,16 @@
  *   Android, Chromebook → Google Play (in the Instagram / Facebook / TikTok in-app browsers the market:// link,
  *                         which opens the Play Store app where an https link would stay in the web view)
  *   iPhone / iPad       → Steam until the App Store link exists (set APP_STORE below)
- *   HarmonyOS NEXT      → the Re:act page (no Google Play there)
+ *   HarmonyOS NEXT      → the React: Rhythm Flight page (no Google Play there)
  *   Windows, Mac, rest  → Steam
- * Link-preview bots get a page with Re:act's own card (og: tags). iPadOS reports itself as a Mac, so a Mac
+ * Link-preview bots get a page with React: Rhythm Flight's own card (og: tags). iPadOS reports itself as a Mac, so a Mac
  * visitor gets the same page, whose script tells an iPad (touch) apart.
  */
 const PACKAGE     = 'games.massivemustache.react';
 const GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=' . PACKAGE;
 const PLAY_APP    = 'market://details?id=' . PACKAGE;
 const STEAM       = 'https://store.steampowered.com/app/5216560/React/';
-const APP_STORE   = '';   // App Store link, once Re:act is there
+const APP_STORE   = '';   // App Store link, once React: Rhythm Flight is there
 const GAME_PAGE   = '/react/';
 const SITE        = 'https://massivemustache.games';
 
@@ -47,8 +47,8 @@ if (!$is_bot) {
 // A link-preview bot, a Mac or an iPad: a card for the bot, the script picks the store for a person.
 $e = fn(string $s): string => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
 $js = fn(string $s): string => json_encode($s, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG);
-$title = 'Re:act – a rhythm game you fly';
-$description = 'Every stone, every pane of ice, every turn lands on the beat. Wishlist Re:act on Steam, play it on Android.';
+$title = 'React: Rhythm Flight – a rhythm game you fly';
+$description = 'Every stone, every pane of ice, every turn lands on the beat. Out now on Google Play, free demo on Steam.';
 $image = SITE . '/assets/games/react/capsule.jpg';
 ?><!doctype html>
 <html lang="en">
@@ -75,8 +75,8 @@ $image = SITE . '/assets/games/react/capsule.jpg';
   </head>
   <body>
     <p>
-      <a href="<?= $e(STEAM) ?>">Re:act on Steam</a>
-      <a href="<?= $e(GOOGLE_PLAY) ?>">Re:act on Google Play</a>
+      <a href="<?= $e(STEAM) ?>">React: Rhythm Flight on Steam</a>
+      <a href="<?= $e(GOOGLE_PLAY) ?>">React: Rhythm Flight on Google Play</a>
     </p>
   </body>
 </html>

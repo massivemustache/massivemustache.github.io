@@ -1,6 +1,6 @@
 <?php
 /*
- * Re:act — Privacy Policy (EN / PL). Polish with ?lang=pl.
+ * React: Rhythm Flight — Privacy Policy (EN / PL). Polish with ?lang=pl.
  * The game collects no personal data: only anonymous gameplay metrics and crash reports.
  */
 require_once __DIR__ . '/../../_includes/functions.php';
@@ -12,10 +12,10 @@ $pl = select_lang($page_langs) === 'pl';
 $effective = '2026-11-11';
 $game_href = game_url('react');
 
-$page_title = $pl ? 'Re:act – polityka prywatności | Massive Mustache' : 'Re:act Privacy Policy | Massive Mustache';
+$page_title = $pl ? 'React: Rhythm Flight – polityka prywatności | Massive Mustache' : 'React: Rhythm Flight Privacy Policy | Massive Mustache';
 $page_description = $pl
-  ? 'Polityka prywatności gry Re:act studia Massive Mustache. Gra nie zbiera danych, które cię identyfikują, tylko metryki rozgrywki i raporty o awariach.'
-  : 'Privacy Policy for the game Re:act by Massive Mustache. The game collects no data that identifies you, only gameplay metrics and crash reports.';
+  ? 'Polityka prywatności gry React: Rhythm Flight studia Massive Mustache. Gra nie zbiera danych, które cię identyfikują, tylko metryki rozgrywki i raporty o awariach.'
+  : 'Privacy Policy for the game React: Rhythm Flight by Massive Mustache. The game collects no data that identifies you, only gameplay metrics and crash reports.';
 $current_game = 'react';
 
 include __DIR__ . '/../../_includes/header.php';
@@ -27,10 +27,10 @@ include __DIR__ . '/../../_includes/header.php';
               <?php render_lang_toggle($page_path, $page_langs); ?>
             </div>
 <?php if ($pl): ?>
-            <h1 id="legal-title">Re:act – polityka prywatności</h1>
+            <h1 id="legal-title">React: Rhythm Flight – polityka prywatności</h1>
             <p class="legal-meta">Obowiązuje od <?= e($effective) ?></p>
 
-            <p>Ta polityka prywatności dotyczy gry <strong><a href="<?= e($game_href) ?>">Re:act</a></strong> (dalej „Gra”) na komputery (Steam) oraz urządzenia mobilne z Androidem (Google Play) i iOS (App Store). Grę stworzył w silniku Godot Engine Massive Mustache Marcin Lusa (dalej „Dostawca”), który jest administratorem danych.</p>
+            <p>Ta polityka prywatności dotyczy gry <strong><a href="<?= e($game_href) ?>">React: Rhythm Flight</a></strong> (dalej „Gra”) na komputery (Steam) oraz urządzenia mobilne z Androidem (Google Play) i iOS (App Store). Grę stworzył w silniku Godot Engine Massive Mustache Marcin Lusa (dalej „Dostawca”), który jest administratorem danych.</p>
             <p>Krótko: <strong>Gra nie ma kont i nie zbiera danych, które pozwalają cię bezpośrednio zidentyfikować.</strong> Zbiera wyłącznie metryki rozgrywki i raporty o awariach, które pomagają nam poprawiać Grę.</p>
 
             <h2>Czy Gra wymaga konta lub rejestracji?</h2>
@@ -85,14 +85,14 @@ include __DIR__ . '/../../_includes/header.php';
             <p>Możemy aktualizować tę politykę, np. gdy w Grze pojawią się nowe funkcje. Nową wersję opublikujemy na tej stronie z nową datą obowiązywania. Polityka obowiązuje od <?= e($effective) ?>.</p>
 
             <h2>Kontakt</h2>
-            <p>Administratorem danych jest Massive Mustache Marcin Lusa (Polska). Pytania o prywatność w Re:act wyślij na <a class="js-contact-link" href="#"></a>.</p>
+            <p>Administratorem danych jest Massive Mustache Marcin Lusa (Polska). Pytania o prywatność w React: Rhythm Flight wyślij na <a class="js-contact-link" href="#"></a>.</p>
 
-            <a class="back-link" href="<?= e($game_href) ?>">Wróć do Re:act</a>
+            <a class="back-link" href="<?= e($game_href) ?>">Wróć do React: Rhythm Flight</a>
 <?php else: ?>
-            <h1 id="legal-title">Re:act Privacy Policy</h1>
+            <h1 id="legal-title">React: Rhythm Flight Privacy Policy</h1>
             <p class="legal-meta">Effective as of <?= e($effective) ?></p>
 
-            <p>This privacy policy applies to the game <strong><a href="<?= e($game_href) ?>">Re:act</a></strong> (hereinafter the "Game") on PC (Steam), Android (Google Play) and iOS (App Store). The Game was developed with the Godot Engine by Massive Mustache Marcin Lusa (hereinafter the "Service Provider"), who is the data controller.</p>
+            <p>This privacy policy applies to the game <strong><a href="<?= e($game_href) ?>">React: Rhythm Flight</a></strong> (hereinafter the "Game") on PC (Steam), Android (Google Play) and iOS (App Store). The Game was developed with the Godot Engine by Massive Mustache Marcin Lusa (hereinafter the "Service Provider"), who is the data controller.</p>
             <p>In short: <strong>the Game has no accounts and collects no data that identifies you directly.</strong> It only collects gameplay metrics and crash reports, which help us improve the Game.</p>
 
             <h2>Does the Game require an account or registration?</h2>
@@ -147,9 +147,9 @@ include __DIR__ . '/../../_includes/header.php';
             <p>We may update this policy, for example when new features come to the Game. The new version will be posted on this page with a new effective date. This policy is effective as of <?= e($effective) ?>.</p>
 
             <h2>How can you contact us?</h2>
-            <p>The data controller is Massive Mustache Marcin Lusa (Poland). If you have any questions about privacy in Re:act, please email us at <a class="js-contact-link" href="#"></a>.</p>
+            <p>The data controller is Massive Mustache Marcin Lusa (Poland). If you have any questions about privacy in React: Rhythm Flight, please email us at <a class="js-contact-link" href="#"></a>.</p>
 
-            <a class="back-link" href="<?= e($game_href) ?>">Back to Re:act</a>
+            <a class="back-link" href="<?= e($game_href) ?>">Back to React: Rhythm Flight</a>
 <?php endif; ?>
           </div>
         </section>

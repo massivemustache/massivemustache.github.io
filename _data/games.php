@@ -89,10 +89,10 @@ return [
     'press_kit' => '',   // e.g. '/gangsofnightglade/press/'
   ],
 
-  // ───────────────────────────── Re:act
+  // ───────────────────────────── React: Rhythm Flight
   'react' => [
-    'title'        => 'Re:act',
-    'short_title'  => 'Re:act',
+    'title'        => 'React: Rhythm Flight',
+    'short_title'  => 'React',
     'genre'        => 'Rhythm flight game',
     'tagline'      => 'A rhythm game you fly.',
     'status'       => 'coming-soon',
@@ -111,7 +111,7 @@ return [
     ],
 
     'description' => [
-      'Re:act is a rhythm game where you fly a crystal ship down a tunnel. Every stone, every pane of ice, every turn lands on the beat, so the music tells you what’s coming.',
+      'React: Rhythm Flight is a rhythm game where you fly a crystal ship down a tunnel. Every stone, every pane of ice, every turn lands on the beat, so the music tells you what’s coming.',
       'Each level is composed together with its own track. The first run is chaos, by the third you start to hear it, and then it clicks: you thread holes, smash ice and ride the drop like a song you know by heart. Crash? Rewind time and fly it again.',
     ],
     'features' => [
@@ -122,7 +122,7 @@ return [
     ],
 
     'videos' => [
-      ['youtube' => 'uE6L6oVf5x4', 'title' => 'Re:act – Trailer'],
+      ['youtube' => 'uE6L6oVf5x4', 'title' => 'React: Rhythm Flight – Trailer'],
     ],
 
     'screenshots_title' => 'Everything on the beat.',
@@ -156,7 +156,7 @@ return [
         'tagline'      => 'Muzyka, przez którą lecisz.',
         'status_label' => 'Wkrótce',
         'description' => [
-          'Re:act to gra rytmiczna, w której lecisz kryształowym statkiem przez tunel. Każdy kamień, każda tafla lodu, każdy zakręt wypada na beat, więc muzyka podpowiada ci, co nadlatuje.',
+          'React: Rhythm Flight to gra rytmiczna, w której lecisz kryształowym statkiem przez tunel. Każdy kamień, każda tafla lodu, każdy zakręt wypada na beat, więc muzyka podpowiada ci, co nadlatuje.',
           'Każdy poziom powstał razem z własnym utworem. Pierwszy przelot to chaos, przy trzecim zaczynasz to słyszeć, a potem wszystko się układa: trafiasz w otwory, rozbijasz lód i wlatujesz w drop jak w piosenkę, którą znasz na pamięć. Rozbicie? Cofasz czas i lecisz jeszcze raz.',
         ],
         'features' => [
@@ -166,7 +166,7 @@ return [
           'Cofanie czasu zamiast restartu: rozbicie to tylko kolejne podejście',
         ],
         'videos' => [
-          ['youtube' => 'uE6L6oVf5x4', 'title' => 'Re:act – zwiastun'],
+          ['youtube' => 'uE6L6oVf5x4', 'title' => 'React: Rhythm Flight – zwiastun'],
         ],
         'screenshots_title' => 'Wszystko na beat.',
         'screenshots' => [
