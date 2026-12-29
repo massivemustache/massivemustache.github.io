@@ -38,10 +38,11 @@ return [
     'status_label' => 'Coming soon',
     'platforms'    => 'PC (Steam)',
 
-    'logo'     => '/assets/games/gangsofnightglade/logo.png',
-    'capsule'  => '/assets/games/gangsofnightglade/capsule.jpg',
+    'logo'     => '/assets/games/gangsofnightglade/logo-v3.webp',
+    'logo_width' => 340,   // optional, px: for a logo that is not a wide strip
+    'capsule'  => '/assets/games/gangsofnightglade/capsule-v3.jpg',
     'capsule_has_title' => true,   // capsule already shows the logo → don't overlay it on the home card
-    'backdrop' => '/assets/games/gangsofnightglade/backdrop.jpg',
+    'backdrop' => '/assets/games/gangsofnightglade/backdrop-v3.jpg',
 
     'theme' => [
       'accent'    => '#35d6ff',   // neon cyan (title)
@@ -60,17 +61,11 @@ return [
       'A single-player story where you decide who to help, and that shapes the ending',
     ],
 
-    // Optional: row of card art shown on the game page.
-    'cards_title' => 'Meet the crew.',
-    'cards' => [
-      '/assets/games/gangsofnightglade/cards/card-01.webp',
-      '/assets/games/gangsofnightglade/cards/card-02.webp',
-      '/assets/games/gangsofnightglade/cards/card-03.webp',
-      '/assets/games/gangsofnightglade/cards/card-04.webp',
-      '/assets/games/gangsofnightglade/cards/card-05.webp',
-      '/assets/games/gangsofnightglade/cards/card-06.webp',
-      '/assets/games/gangsofnightglade/cards/card-07.webp',
-      '/assets/games/gangsofnightglade/cards/card-08.webp',
+    // Optional: wide picture of the characters shown on the game page.
+    'crew' => [
+      'title' => 'Meet the crew.',
+      'src'   => '/assets/games/gangsofnightglade/crew.webp',   // 1560 × 878
+      'alt'   => 'The crew: Patch the badger, Matoaka the roe deer, Gruda the boar and Yutu the hare',
     ],
 
     'videos' => [

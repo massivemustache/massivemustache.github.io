@@ -31,7 +31,7 @@ include __DIR__ . '/header.php';
           <div class="shell hero-content">
             <div class="identity">
               <?php render_lang_toggle($page_path, $page_langs); ?>
-              <img class="game-logo" src="<?= e($g['logo']) ?>" alt="<?= e($g['title']) ?>" />
+              <img class="game-logo" src="<?= e($g['logo']) ?>" alt="<?= e($g['title']) ?>"<?php if (!empty($g['logo_width'])): ?> style="width: min(<?= (int) $g['logo_width'] ?>px, 80%); margin-left: 0"<?php endif; ?> />
               <div class="game-meta">
                 <span class="status-pill"><?= e($g['status_label']) ?></span>
                 <span><?= e($g['genre']) ?></span>
@@ -66,19 +66,15 @@ include __DIR__ . '/header.php';
               <?php endforeach; ?>
             </ul>
 
-            <?php if (!empty($g['cards'])): ?>
-              <div class="cards-showcase" aria-labelledby="cards-title">
+            <?php if (!empty($g['crew'])): ?>
+              <div class="crew" aria-labelledby="crew-title">
                 <div class="section-head">
                   <div>
-                    <p class="section-kicker"><?= e(ui('cards')) ?></p>
-                    <h2 id="cards-title"><?= e($g['cards_title'] ?? ui('cards_title')) ?></h2>
+                    <p class="section-kicker"><?= e(ui('crew')) ?></p>
+                    <h2 id="crew-title"><?= e($g['crew']['title']) ?></h2>
                   </div>
                 </div>
-                <div class="card-fan">
-                  <?php foreach ($g['cards'] as $i => $card): ?>
-                    <img src="<?= e($card) ?>" alt="" loading="lazy" style="--i: <?= $i ?>; --n: <?= count($g['cards']) ?>;" />
-                  <?php endforeach; ?>
-                </div>
+                <img src="<?= e($g['crew']['src']) ?>" alt="<?= e($g['crew']['alt']) ?>" loading="lazy" />
               </div>
             <?php endif; ?>
 
