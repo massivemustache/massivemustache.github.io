@@ -173,16 +173,17 @@ return [
     ],
 
     'videos' => [
-      ['youtube' => 'ThlmXC9Eheg', 'title' => 'Gangs of Nightglade – Trailer'],
+      ['youtube' => 'nhYE_kz0QKU', 'title' => 'Gangs of Nightglade – Gameplay Trailer'],
     ],
 
     'screenshots_title' => 'Welcome to Nightglade.',
     'screenshots' => [
-      ['src' => '/assets/games/gangsofnightglade/screenshots/shot-01.jpg', 'alt' => 'Gangs of Nightglade main menu'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/shot-02.jpg', 'alt' => 'Card battle on a subway platform with a unit’s special ability'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/shot-03.jpg', 'alt' => 'Story scene in the crew’s hideout'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/shot-04.jpg', 'alt' => 'Cards played across the board'],
-      ['src' => '/assets/games/gangsofnightglade/screenshots/shot-05.jpg', 'alt' => 'Story scene with a holographic call'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/jump.jpg', 'alt' => 'Taxi jumping a raised bridge at the docks with the police in pursuit'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/race.jpg', 'alt' => 'Street race through the forest, trading paint at 180 km/h'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/brass.jpg', 'alt' => 'Story scene: Brass calls the crew as a hologram and asks about the missing cargo'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/sunkwater.jpg', 'alt' => 'Driving through Sunkwater, a floating settlement lit by lanterns'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/cards.jpg', 'alt' => 'Card battle on a subway platform'],
+      ['src' => '/assets/games/gangsofnightglade/screenshots/chase.jpg', 'alt' => 'Police chase down a neon-lit street'],
     ],
 
     'stores' => [
