@@ -19,7 +19,8 @@ $current_game     = $current_game ?? null;
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta property="og:title" content="<?= e($page_title) ?>" />
     <meta property="og:description" content="<?= e($page_description) ?>" />
-    <meta property="og:image" content="<?= e($og_image) ?>" />
+    <meta property="og:image" content="<?= e(rtrim($SITE['url'], '/') . $og_image) ?>" />
+    <meta name="twitter:card" content="summary_large_image" />
     <?php if ($page_path !== null && count($page_langs) > 1):
       $origin = rtrim($SITE['url'], '/');
       foreach ($page_langs as $alt_lang): ?>
